@@ -1,0 +1,400 @@
+.cultural-insights-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  line-height: 1.6;
+}
+
+.cultural-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.back-link {
+  color: #3498db;
+  text-decoration: none;
+  font-weight: 500;
+  margin-bottom: 1rem;
+  display: inline-block;
+  transition: color 0.2s ease;
+}
+
+.back-link:hover {
+  color: #2980b9;
+}
+
+.cultural-header h1 {
+  font-size: 2.5rem;
+  color: #2c3e50;
+  margin-bottom: 1rem;
+}
+
+.cultural-subtitle {
+  font-size: 1.2rem;
+  color: #7f8c8d;
+  max-width: 800px;
+  margin: 0 auto 1.5rem auto;
+}
+
+.content-stats {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+.stat-item {
+  background: #f8f9fa;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  color: #2c3e50;
+  font-weight: 500;
+  border: 1px solid #e1e8ed;
+}
+
+.cultural-filters {
+  margin-bottom: 2rem;
+}
+
+.filter-section {
+  margin-bottom: 1.5rem;
+}
+
+.filter-section h3 {
+  color: #2c3e50;
+  margin-bottom: 0.75rem;
+  font-size: 1.1rem;
+}
+
+.filter-tabs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.filter-tab {
+  padding: 0.75rem 1.5rem;
+  border: 2px solid #e1e8ed;
+  background: white;
+  color: #2c3e50;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 500;
+}
+
+.filter-tab:hover {
+  border-color: #3498db;
+  color: #3498db;
+}
+
+.filter-tab.active {
+  background: #3498db;
+  border-color: #3498db;
+  color: white;
+}
+
+.cultural-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.cultural-card {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e1e8ed;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cultural-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.cultural-card.city-culture {
+  border-left: 5px solid #e67e22;
+}
+
+.cultural-card.festival {
+  border-left: 5px solid #9b59b6;
+}
+
+.cultural-card.custom {
+  border-left: 5px solid #27ae60;
+}
+
+.cultural-card.etiquette {
+  border-left: 5px solid #3498db;
+}
+
+.cultural-card-header {
+  margin-bottom: 2rem;
+}
+
+.cultural-type-badge {
+  display: inline-block;
+  background: #f8f9fa;
+  color: #6c757d;
+  padding: 0.25rem 0.75rem;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.cultural-card-header h2 {
+  color: #2c3e50;
+  margin-bottom: 0.75rem;
+  font-size: 1.8rem;
+}
+
+.cultural-description {
+  color: #7f8c8d;
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.cultural-context {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  border-left: 4px solid #3498db;
+}
+
+.cultural-context h3 {
+  color: #2c3e50;
+  margin-bottom: 0.75rem;
+  font-size: 1.2rem;
+}
+
+.cultural-context p {
+  margin: 0;
+  color: #2c3e50;
+}
+
+.cultural-identity {
+  background: #f0f8ff;
+  padding: 1rem;
+  border-radius: 6px;
+  border-left: 3px solid #4a90e2;
+}
+
+.cultural-identity p {
+  margin: 0.5rem 0;
+  color: #2c3e50;
+}
+
+.cultural-identity strong {
+  color: #4a90e2;
+}
+
+.cultural-section {
+  margin-bottom: 1.5rem;
+}
+
+.cultural-section h3 {
+  color: #2c3e50;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  border-bottom: 2px solid #ecf0f1;
+  padding-bottom: 0.5rem;
+}
+
+.cultural-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.cultural-list li {
+  background: #f8f9fa;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.5rem;
+  border-radius: 6px;
+  border-left: 3px solid #3498db;
+  color: #2c3e50;
+}
+
+.guidance-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.guidance-list li {
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.5rem;
+  border-radius: 6px;
+  color: #2c3e50;
+}
+
+.do-item {
+  background: #d5f4e6;
+  border-left: 3px solid #27ae60;
+}
+
+.dont-item {
+  background: #fdf2f2;
+  border-left: 3px solid #e74c3c;
+}
+
+.cultural-timing {
+  display: flex;
+  gap: 2rem;
+  margin: 1.5rem 0;
+  padding: 1rem;
+  background: #fff3cd;
+  border-radius: 8px;
+  border-left: 4px solid #f39c12;
+}
+
+.timing-item {
+  color: #2c3e50;
+}
+
+.timing-item strong {
+  color: #f39c12;
+}
+
+.cultural-locations {
+  margin: 1.5rem 0;
+}
+
+.cultural-locations h4 {
+  color: #2c3e50;
+  margin-bottom: 0.75rem;
+}
+
+.location-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.location-tag {
+  background: #e3f2fd;
+  color: #1976d2;
+  padding: 0.25rem 0.75rem;
+  border-radius: 15px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.cultural-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #ecf0f1;
+}
+
+.cultural-tag {
+  background: #6c757d;
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.cultural-footer {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 2px solid #ecf0f1;
+}
+
+.cultural-note {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.cultural-note h3 {
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+}
+
+.cultural-note p {
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  opacity: 0.95;
+}
+
+.loading, .error, .no-content {
+  text-align: center;
+  padding: 3rem;
+  font-size: 1.2rem;
+}
+
+.loading {
+  color: #3498db;
+}
+
+.error {
+  color: #e74c3c;
+  background: #fdf2f2;
+  border: 1px solid #f5c6cb;
+  border-radius: 8px;
+  margin: 2rem auto;
+  max-width: 500px;
+}
+
+.no-content {
+  color: #7f8c8d;
+  background: #f8f9fa;
+  border: 1px solid #e1e8ed;
+  border-radius: 8px;
+  margin: 2rem auto;
+  max-width: 500px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .cultural-insights-page {
+    padding: 1rem;
+  }
+  
+  .cultural-header h1 {
+    font-size: 2rem;
+  }
+  
+  .filter-tabs {
+    justify-content: flex-start;
+    overflow-x: auto;
+    padding-bottom: 0.5rem;
+  }
+  
+  .filter-tab {
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  
+  .cultural-card {
+    padding: 1.5rem;
+  }
+  
+  .cultural-timing {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .location-tags {
+    justify-content: flex-start;
+  }
+  
+  .cultural-tags {
+    justify-content: flex-start;
+  }
+}

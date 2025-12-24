@@ -1,0 +1,372 @@
+.festival-indicator {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.festival-indicator.empty {
+  padding: 2rem;
+  text-align: center;
+}
+
+.empty-content {
+  color: #6c757d;
+}
+
+.empty-icon {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.festival-header {
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #6f42c1, #e83e8c);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.festival-title {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.festival-legend {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.875rem;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+}
+
+.festivals-container {
+  padding: 1.5rem;
+}
+
+/* Horizontal Layout */
+.festivals-container.horizontal {
+  display: flex;
+  gap: 1.5rem;
+  overflow-x: auto;
+  padding-bottom: 0.5rem;
+}
+
+.festivals-container.horizontal .festival-card {
+  min-width: 320px;
+  flex-shrink: 0;
+}
+
+/* Vertical Layout */
+.festivals-container.vertical {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Compact Layout */
+.festivals-container.compact {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.festivals-container.compact .festival-card {
+  padding: 1rem;
+}
+
+.festivals-container.compact .festival-significance,
+.festivals-container.compact .festival-activities {
+  display: none;
+}
+
+/* Festival Card */
+.festival-card {
+  background: white;
+  border: 2px solid #e9ecef;
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.festival-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--festival-color, #6f42c1);
+}
+
+.festival-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.festival-card.active {
+  border-color: #28a745;
+  background: linear-gradient(135deg, rgba(40, 167, 69, 0.1), rgba(255, 193, 7, 0.1));
+  animation: festivalGlow 2s ease-in-out infinite alternate;
+}
+
+.festival-card.upcoming {
+  border-color: #007bff;
+  background: rgba(0, 123, 255, 0.05);
+}
+
+@keyframes festivalGlow {
+  0% { box-shadow: 0 4px 12px rgba(40, 167, 69, 0.2); }
+  100% { box-shadow: 0 6px 20px rgba(40, 167, 69, 0.4); }
+}
+
+.festival-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  gap: 1rem;
+}
+
+.festival-info {
+  flex: 1;
+}
+
+.festival-name {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.festival-card.active .festival-name {
+  color: white;
+}
+
+.festival-date {
+  font-size: 0.875rem;
+  color: #6c757d;
+  font-weight: 500;
+}
+
+.festival-card.active .festival-date {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.duration {
+  font-style: italic;
+}
+
+.status-badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.status-badge.active {
+  background: #28a745;
+  color: white;
+  animation: pulse 2s infinite;
+}
+
+.status-badge.upcoming {
+  background: #007bff;
+  color: white;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+.festival-symbols {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.festival-symbol {
+  font-size: 1.5rem;
+  padding: 0.5rem;
+  background: rgba(111, 66, 193, 0.1);
+  border-radius: 50%;
+  transition: transform 0.2s ease;
+}
+
+.festival-symbol:hover {
+  transform: scale(1.2);
+}
+
+.festival-card.active .festival-symbol {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.festival-significance {
+  margin: 0 0 1rem 0;
+  color: #495057;
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+.festival-card.active .festival-significance {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.festival-activities {
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+}
+
+.festival-activities strong {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #495057;
+}
+
+.festival-card.active .festival-activities strong {
+  color: white;
+}
+
+.activities-list {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.activity-tag {
+  padding: 0.25rem 0.75rem;
+  background: #e9ecef;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  color: #495057;
+  font-weight: 500;
+}
+
+.festival-card.active .activity-tag {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+.activity-more {
+  padding: 0.25rem 0.75rem;
+  background: #6c757d;
+  color: white;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.festival-colors {
+  font-size: 0.875rem;
+}
+
+.festival-colors strong {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #495057;
+}
+
+.festival-card.active .festival-colors strong {
+  color: white;
+}
+
+.color-palette {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.color-swatch {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 2px solid white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.color-swatch:hover {
+  transform: scale(1.2);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .festival-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .festival-legend {
+    width: 100%;
+    justify-content: space-around;
+  }
+
+  .festivals-container.horizontal {
+    flex-direction: column;
+  }
+
+  .festivals-container.horizontal .festival-card {
+    min-width: auto;
+  }
+
+  .festivals-container.compact {
+    grid-template-columns: 1fr;
+  }
+
+  .festival-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .status-badge {
+    align-self: flex-start;
+  }
+
+  .festival-symbols {
+    justify-content: center;
+  }
+
+  .activities-list {
+    justify-content: center;
+  }
+
+  .color-palette {
+    justify-content: center;
+  }
+}
+
+/* Scrollbar styling for horizontal layout */
+.festivals-container.horizontal::-webkit-scrollbar {
+  height: 8px;
+}
+
+.festivals-container.horizontal::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.festivals-container.horizontal::-webkit-scrollbar-thumb {
+  background: #6f42c1;
+  border-radius: 4px;
+}
+
+.festivals-container.horizontal::-webkit-scrollbar-thumb:hover {
+  background: #5a2d91;
+}

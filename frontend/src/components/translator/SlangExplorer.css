@@ -1,0 +1,802 @@
+/* Slang Explorer Styles */
+.slang-explorer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Loading State */
+.slang-explorer.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
+
+.loading-spinner {
+  text-align: center;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid #ff6b35;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 20px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Header */
+.slang-header {
+  text-align: center;
+  margin-bottom: 40px;
+  padding: 30px;
+  background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+  border-radius: 15px;
+  color: white;
+}
+
+.slang-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin: 0 0 10px 0;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.slang-subtitle {
+  font-size: 1.2rem;
+  margin: 0 0 30px 0;
+  opacity: 0.9;
+}
+
+.guide-info {
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 10px;
+  text-align: left;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.guide-info h2 {
+  margin: 0 0 15px 0;
+  font-size: 1.4rem;
+}
+
+.guide-info p {
+  margin: 0 0 10px 0;
+}
+
+.guide-features {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.guide-features li {
+  padding: 5px 0;
+  padding-left: 20px;
+  position: relative;
+}
+
+.guide-features li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: #fff;
+  font-weight: bold;
+}
+
+/* Controls */
+.slang-controls {
+  background: #f8f9fa;
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.search-section {
+  margin-bottom: 20px;
+}
+
+.search-wrapper {
+  position: relative;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.search-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.2rem;
+  color: #666;
+}
+
+.search-input {
+  width: 100%;
+  padding: 12px 15px 12px 45px;
+  border: 2px solid #ddd;
+  border-radius: 25px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.search-input:focus {
+  border-color: #ff6b35;
+}
+
+.clear-search {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  color: #666;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.clear-search:hover {
+  color: #ff6b35;
+}
+
+.category-filters {
+  margin-bottom: 20px;
+}
+
+.filter-label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.category-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.category-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border: 2px solid #ddd;
+  border-radius: 25px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.category-button:hover {
+  border-color: #ff6b35;
+  background: #fff5f2;
+}
+
+.category-button.active {
+  border-color: #ff6b35;
+  background: #ff6b35;
+  color: white;
+}
+
+.category-icon {
+  font-size: 1.1rem;
+}
+
+.results-summary {
+  text-align: center;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+/* Category Overview */
+.category-overview {
+  margin-bottom: 40px;
+}
+
+.category-overview h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+  font-size: 1.8rem;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.category-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+  border: 2px solid transparent;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  border-color: #ff6b35;
+}
+
+.category-card-icon {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.category-card-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin: 0 0 10px 0;
+  color: #333;
+}
+
+.category-card-description {
+  color: #666;
+  margin: 0 0 15px 0;
+  line-height: 1.5;
+}
+
+.category-card-count {
+  font-size: 0.9rem;
+  color: #ff6b35;
+  font-weight: 600;
+}
+
+/* Slang Entries */
+.slang-entries {
+  margin-bottom: 40px;
+}
+
+.no-entries {
+  text-align: center;
+  padding: 60px 20px;
+  color: #666;
+}
+
+.no-entries-icon {
+  font-size: 4rem;
+  margin-bottom: 20px;
+}
+
+.no-entries h3 {
+  margin: 0 0 10px 0;
+  color: #333;
+}
+
+.entries-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.slang-entry {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.slang-entry:hover {
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.entry-header {
+  padding: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.entry-main {
+  flex: 1;
+}
+
+.entry-word {
+  margin-bottom: 15px;
+}
+
+.english-word {
+  display: block;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.native-words {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.marathi-word,
+.hindi-word {
+  font-size: 1.4rem;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 8px;
+}
+
+.marathi-word {
+  background: #e3f2fd;
+  color: #1976d2;
+}
+
+.hindi-word {
+  background: #f3e5f5;
+  color: #7b1fa2;
+}
+
+.entry-pronunciation {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  padding: 10px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.pronunciation-label {
+  font-weight: 600;
+  color: #666;
+}
+
+.pronunciation-text {
+  font-style: italic;
+  color: #333;
+}
+
+.pronunciation-play {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 50%;
+  transition: background-color 0.3s ease;
+}
+
+.pronunciation-play:hover {
+  background: #e0e0e0;
+}
+
+.entry-meaning {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.meaning-label {
+  font-weight: 600;
+  color: #666;
+  min-width: 70px;
+}
+
+.meaning-text {
+  color: #333;
+  line-height: 1.5;
+}
+
+.entry-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.category-badge {
+  background: #ff6b35;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.expand-button {
+  width: 40px;
+  height: 40px;
+  border: 2px solid #ddd;
+  border-radius: 50%;
+  background: white;
+  cursor: pointer;
+  font-size: 1.2rem;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.expand-button:hover {
+  border-color: #ff6b35;
+  background: #ff6b35;
+  color: white;
+}
+
+/* Entry Details */
+.entry-details {
+  padding: 0 25px 25px 25px;
+  border-top: 1px solid #eee;
+  background: #fafafa;
+}
+
+.detail-section {
+  margin-bottom: 20px;
+}
+
+.detail-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 10px 0;
+  padding-top: 15px;
+}
+
+.detail-text {
+  color: #666;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.tone-variations {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tone-variation {
+  display: flex;
+  gap: 10px;
+  padding: 8px;
+  background: white;
+  border-radius: 6px;
+}
+
+.tone-label {
+  font-weight: 600;
+  color: #ff6b35;
+  min-width: 80px;
+}
+
+.tone-text {
+  color: #333;
+  flex: 1;
+}
+
+.usage-examples,
+.related-phrases,
+.bargaining-followups {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.usage-example,
+.related-phrase,
+.bargaining-followup {
+  padding: 8px 12px;
+  margin-bottom: 6px;
+  background: white;
+  border-radius: 6px;
+  border-left: 4px solid #ff6b35;
+  color: #333;
+}
+
+.regional-variations {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.regional-variation {
+  display: flex;
+  gap: 10px;
+  padding: 8px;
+  background: white;
+  border-radius: 6px;
+}
+
+.region-label {
+  font-weight: 600;
+  color: #1976d2;
+  min-width: 100px;
+  text-transform: capitalize;
+}
+
+.region-text {
+  color: #333;
+  flex: 1;
+}
+
+.usage-guidelines {
+  margin: 20px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.guideline {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.when-to-use {
+  background: #e8f5e8;
+  border-left: 4px solid #4caf50;
+}
+
+.when-to-avoid {
+  background: #fff3e0;
+  border-left: 4px solid #ff9800;
+}
+
+.guideline-icon {
+  font-size: 1.2rem;
+}
+
+.guideline-content {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.guideline-label {
+  font-weight: 600;
+  color: #333;
+}
+
+.guideline-text {
+  color: #666;
+  line-height: 1.5;
+}
+
+.cultural-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 15px;
+  background: #e3f2fd;
+  border-radius: 8px;
+  border-left: 4px solid #2196f3;
+  margin-top: 15px;
+}
+
+.cultural-note-icon {
+  font-size: 1.2rem;
+}
+
+.cultural-note-content {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.cultural-note-label {
+  font-weight: 600;
+  color: #1976d2;
+}
+
+.cultural-note-text {
+  color: #333;
+  line-height: 1.5;
+}
+
+/* Stats */
+.slang-stats {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  margin-bottom: 40px;
+}
+
+.stats-title {
+  text-align: center;
+  margin: 0 0 25px 0;
+  color: #333;
+  font-size: 1.5rem;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+.stat-item {
+  text-align: center;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 10px;
+}
+
+.stat-number {
+  display: block;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #ff6b35;
+  margin-bottom: 5px;
+}
+
+.stat-label {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+/* Cultural Tips */
+.cultural-tips-section {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.tips-title {
+  text-align: center;
+  margin: 0 0 25px 0;
+  color: #333;
+  font-size: 1.5rem;
+}
+
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.tip-card {
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.tip-card:hover {
+  background: #fff5f2;
+  transform: translateY(-2px);
+}
+
+.tip-icon {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  display: block;
+}
+
+.tip-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 10px 0;
+}
+
+.tip-text {
+  color: #666;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .slang-explorer {
+    padding: 15px;
+  }
+
+  .slang-title {
+    font-size: 2rem;
+  }
+
+  .slang-subtitle {
+    font-size: 1rem;
+  }
+
+  .guide-info {
+    padding: 15px;
+  }
+
+  .slang-controls {
+    padding: 20px;
+  }
+
+  .category-buttons {
+    justify-content: flex-start;
+  }
+
+  .category-button {
+    font-size: 0.8rem;
+    padding: 8px 12px;
+  }
+
+  .entry-header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .entry-actions {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  .native-words {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .tone-variation,
+  .regional-variation {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .tone-label,
+  .region-label {
+    min-width: auto;
+  }
+
+  .stats-grid,
+  .tips-grid {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  }
+
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .slang-title {
+    font-size: 1.8rem;
+  }
+
+  .english-word {
+    font-size: 1.5rem;
+  }
+
+  .marathi-word,
+  .hindi-word {
+    font-size: 1.2rem;
+  }
+
+  .entry-details {
+    padding: 0 15px 20px 15px;
+  }
+
+  .guideline {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .cultural-note {
+    flex-direction: column;
+    gap: 8px;
+  }
+}

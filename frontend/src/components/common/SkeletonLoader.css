@@ -1,0 +1,290 @@
+.skeleton {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  display: block;
+}
+
+.skeleton--animate {
+  animation: skeleton-loading 1.5s infinite;
+}
+
+@keyframes skeleton-loading {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* Text skeleton */
+.skeleton-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.skeleton-text__line {
+  margin-bottom: 0.25rem;
+}
+
+.skeleton-text__line:last-child {
+  margin-bottom: 0;
+}
+
+/* Card skeleton */
+.skeleton-card {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+  background: white;
+}
+
+.skeleton-card__image {
+  width: 100%;
+}
+
+.skeleton-card__content {
+  padding: 1rem;
+}
+
+.skeleton-card__title {
+  margin-bottom: 0.75rem;
+}
+
+.skeleton-card__description {
+  margin-top: 0.5rem;
+}
+
+/* List skeleton */
+.skeleton-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.skeleton-list__item {
+  border-radius: 4px;
+}
+
+/* Table skeleton */
+.skeleton-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.skeleton-table__header {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.skeleton-table__header-cell {
+  flex: 1;
+}
+
+.skeleton-table__body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.skeleton-table__row {
+  display: flex;
+  gap: 1rem;
+}
+
+.skeleton-table__cell {
+  flex: 1;
+}
+
+/* City card skeleton */
+.skeleton-city-card {
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.skeleton-city-card__content {
+  padding: 1rem;
+}
+
+.skeleton-city-card__title {
+  margin-bottom: 0.5rem;
+}
+
+.skeleton-city-card__tier {
+  margin-bottom: 0.75rem;
+}
+
+.skeleton-city-card__description {
+  margin-bottom: 1rem;
+}
+
+.skeleton-city-card__stats {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+/* Food card skeleton */
+.skeleton-food-card {
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.skeleton-food-card__content {
+  padding: 1rem;
+}
+
+.skeleton-food-card__name {
+  margin-bottom: 0.25rem;
+}
+
+.skeleton-food-card__local-name {
+  margin-bottom: 0.75rem;
+}
+
+.skeleton-food-card__description {
+  margin-bottom: 1rem;
+}
+
+.skeleton-food-card__footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+/* Translation result skeleton */
+.skeleton-translation-result {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 1rem;
+  background: white;
+}
+
+.skeleton-translation-result__original {
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.skeleton-translation-result__translated {
+  margin-top: 1rem;
+}
+
+.skeleton-translation-result__label {
+  margin-bottom: 0.5rem;
+}
+
+.skeleton-translation-result__text {
+  margin-bottom: 0.5rem;
+}
+
+.skeleton-translation-result__pronunciation {
+  margin-top: 0.25rem;
+}
+
+/* Route result skeleton */
+.skeleton-route-result {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 1rem;
+  background: white;
+}
+
+.skeleton-route-result__header {
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.skeleton-route-result__header > .skeleton:first-child {
+  margin-bottom: 0.5rem;
+}
+
+.skeleton-route-result__details {
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.skeleton-route-result__map {
+  margin-top: 1rem;
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .skeleton {
+    background: linear-gradient(90deg, #2a2a2a 25%, #3a3a3a 50%, #2a2a2a 75%);
+    background-size: 200% 100%;
+  }
+
+  .skeleton-card,
+  .skeleton-city-card,
+  .skeleton-food-card,
+  .skeleton-translation-result,
+  .skeleton-route-result {
+    background: #1a1a1a;
+    border-color: #3a3a3a;
+  }
+
+  .skeleton-table__header {
+    border-bottom-color: #3a3a3a;
+  }
+
+  .skeleton-translation-result__original {
+    border-bottom-color: #2a2a2a;
+  }
+
+  .skeleton-route-result__header {
+    border-bottom-color: #2a2a2a;
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .skeleton--animate {
+    animation: none;
+    background: #f0f0f0;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    .skeleton--animate {
+      background: #2a2a2a;
+    }
+  }
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .skeleton-card__content,
+  .skeleton-city-card__content,
+  .skeleton-food-card__content {
+    padding: 0.75rem;
+  }
+
+  .skeleton-translation-result,
+  .skeleton-route-result {
+    padding: 0.75rem;
+  }
+
+  .skeleton-city-card__stats,
+  .skeleton-food-card__footer {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .skeleton-table__header,
+  .skeleton-table__row {
+    gap: 0.5rem;
+  }
+}

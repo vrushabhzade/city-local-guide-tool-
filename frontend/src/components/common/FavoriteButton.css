@@ -1,0 +1,131 @@
+.favorite-button,
+.favorite-icon {
+  border: none;
+  background: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.favorite-button:hover,
+.favorite-icon:hover {
+  background: rgba(255, 107, 53, 0.1);
+  transform: scale(1.1);
+}
+
+.favorite-button:active,
+.favorite-icon:active {
+  transform: scale(0.95);
+}
+
+.favorite-button.favorited,
+.favorite-icon.favorited {
+  animation: heartbeat 0.6s ease-in-out;
+}
+
+@keyframes heartbeat {
+  0% { transform: scale(1); }
+  25% { transform: scale(1.2); }
+  50% { transform: scale(1.1); }
+  75% { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
+
+/* Size variants */
+.favorite-button.small,
+.favorite-icon.small {
+  padding: 0.25rem;
+  font-size: 0.875rem;
+}
+
+.favorite-button.medium,
+.favorite-icon.medium {
+  padding: 0.5rem;
+  font-size: 1rem;
+}
+
+.favorite-button.large,
+.favorite-icon.large {
+  padding: 0.75rem;
+  font-size: 1.25rem;
+}
+
+/* Button variant with label */
+.favorite-button {
+  border-radius: 25px;
+  background: white;
+  border: 2px solid #e9ecef;
+  color: #495057;
+  font-weight: 500;
+}
+
+.favorite-button:hover {
+  border-color: #ff6b35;
+  background: rgba(255, 107, 53, 0.05);
+}
+
+.favorite-button.favorited {
+  border-color: #ff6b35;
+  background: rgba(255, 107, 53, 0.1);
+  color: #ff6b35;
+}
+
+.favorite-label {
+  font-size: 0.875rem;
+  white-space: nowrap;
+}
+
+/* Icon only variant */
+.favorite-icon {
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.favorite-icon:hover {
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.favorite-icon.favorited {
+  background: rgba(255, 107, 53, 0.1);
+  border-color: rgba(255, 107, 53, 0.3);
+}
+
+/* Disabled state */
+.favorite-button:disabled,
+.favorite-icon:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.favorite-button:disabled:hover,
+.favorite-icon:disabled:hover {
+  background: none;
+  transform: none;
+}
+
+/* Accessibility */
+.favorite-button:focus,
+.favorite-icon:focus {
+  outline: 2px solid #ff6b35;
+  outline-offset: 2px;
+}
+
+/* Loading state */
+.favorite-button:disabled .favorite-icon,
+.favorite-icon:disabled {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}

@@ -1,0 +1,407 @@
+.food-imagery {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.food-imagery:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Horizontal Layout */
+.food-imagery.horizontal {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  padding: 1.5rem;
+}
+
+.food-imagery.horizontal .food-visual {
+  flex-shrink: 0;
+  width: 120px;
+}
+
+.food-imagery.horizontal .food-info {
+  flex: 1;
+}
+
+/* Vertical Layout */
+.food-imagery.vertical {
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+}
+
+.food-imagery.vertical .food-visual {
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+/* Compact Layout */
+.food-imagery.compact {
+  padding: 1rem;
+  text-align: center;
+}
+
+.food-imagery.compact .cultural-context,
+.food-imagery.compact .eating-etiquette {
+  display: none;
+}
+
+.food-imagery.compact .food-properties {
+  justify-content: center;
+}
+
+/* Food Visual */
+.food-visual {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.food-emoji {
+  font-size: 4rem;
+  margin-bottom: 0.5rem;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.food-category-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.25rem 0.75rem;
+  background: linear-gradient(135deg, #ff6b35, #f7931e);
+  color: white;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.category-icon {
+  font-size: 0.875rem;
+}
+
+/* Food Information */
+.food-info {
+  flex: 1;
+}
+
+.food-names {
+  margin-bottom: 1rem;
+}
+
+.food-name {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #2c3e50;
+  background: linear-gradient(135deg, #ff6b35, #f7931e);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.local-names {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.875rem;
+}
+
+.marathi-name {
+  color: #6c757d;
+  font-weight: 500;
+}
+
+.pronunciation {
+  color: #007bff;
+  font-style: italic;
+}
+
+/* Food Properties */
+.food-properties {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.dietary-info {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.dietary-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.dietary-badge.vegetarian {
+  background: rgba(40, 167, 69, 0.1);
+  color: #28a745;
+  border: 1px solid rgba(40, 167, 69, 0.3);
+}
+
+.dietary-badge.vegan {
+  background: rgba(32, 201, 151, 0.1);
+  color: #20c997;
+  border: 1px solid rgba(32, 201, 151, 0.3);
+}
+
+.dietary-badge.non-vegetarian {
+  background: rgba(220, 53, 69, 0.1);
+  color: #dc3545;
+  border: 1px solid rgba(220, 53, 69, 0.3);
+}
+
+.dietary-badge.jain {
+  background: rgba(255, 193, 7, 0.1);
+  color: #ffc107;
+  border: 1px solid rgba(255, 193, 7, 0.3);
+}
+
+.dietary-badge.gluten-free {
+  background: rgba(111, 66, 193, 0.1);
+  color: #6f42c1;
+  border: 1px solid rgba(111, 66, 193, 0.3);
+}
+
+.spice-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.25rem 0.75rem;
+  background: rgba(255, 107, 53, 0.1);
+  border: 1px solid rgba(255, 107, 53, 0.3);
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+/* Cultural Context */
+.cultural-context {
+  margin-bottom: 1rem;
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border-left: 4px solid #ff6b35;
+}
+
+.cultural-significance h5 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #495057;
+}
+
+.cultural-significance p {
+  margin: 0 0 1rem 0;
+  color: #6c757d;
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+.cultural-symbols {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.symbols-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #495057;
+}
+
+.symbols-list {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.cultural-symbol {
+  font-size: 1.25rem;
+  padding: 0.25rem;
+  background: rgba(255, 107, 53, 0.1);
+  border-radius: 50%;
+  transition: transform 0.2s ease;
+}
+
+.cultural-symbol:hover {
+  transform: scale(1.2);
+}
+
+.festival-associations {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.festivals-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #495057;
+}
+
+.festivals-list {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.festival-tag {
+  padding: 0.25rem 0.75rem;
+  background: rgba(111, 66, 193, 0.1);
+  color: #6f42c1;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+/* Seasonal Information */
+.seasonal-info {
+  margin-bottom: 1rem;
+}
+
+.seasonal-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.25rem 0.75rem;
+  background: rgba(0, 123, 255, 0.1);
+  border: 1px solid rgba(0, 123, 255, 0.3);
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+/* Food Stats */
+.food-stats {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.price-info,
+.popularity-info {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.price-label,
+.popularity-label {
+  font-weight: 500;
+  color: #495057;
+}
+
+.price-range {
+  font-weight: 600;
+  color: #28a745;
+}
+
+.popularity-rating {
+  font-weight: 600;
+  color: #ff6b35;
+}
+
+/* Eating Etiquette */
+.eating-etiquette {
+  background: rgba(40, 167, 69, 0.05);
+  padding: 1rem;
+  border-radius: 8px;
+  border-left: 4px solid #28a745;
+}
+
+.eating-etiquette h5 {
+  margin: 0 0 0.75rem 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #28a745;
+}
+
+.etiquette-list {
+  margin: 0;
+  padding-left: 1.25rem;
+  color: #495057;
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+.etiquette-list li {
+  margin-bottom: 0.25rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .food-imagery.horizontal {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .food-imagery.horizontal .food-visual {
+    width: auto;
+    margin-bottom: 1rem;
+  }
+
+  .food-properties {
+    justify-content: center;
+  }
+
+  .food-stats {
+    justify-content: center;
+  }
+
+  .cultural-symbols,
+  .festival-associations {
+    justify-content: center;
+  }
+
+  .food-name {
+    font-size: 1.25rem;
+  }
+
+  .food-emoji {
+    font-size: 3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .food-imagery {
+    padding: 1rem;
+  }
+
+  .cultural-context,
+  .eating-etiquette {
+    padding: 0.75rem;
+  }
+
+  .dietary-info,
+  .symbols-list,
+  .festivals-list {
+    justify-content: center;
+  }
+
+  .food-properties,
+  .food-stats {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+  }
+}

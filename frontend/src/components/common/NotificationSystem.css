@@ -1,0 +1,245 @@
+.notification-system {
+  position: fixed;
+  z-index: 9999;
+  pointer-events: none;
+  max-width: 400px;
+  width: 100%;
+}
+
+.notification-system--top-right {
+  top: 1rem;
+  right: 1rem;
+}
+
+.notification-system--top-left {
+  top: 1rem;
+  left: 1rem;
+}
+
+.notification-system--bottom-right {
+  bottom: 1rem;
+  right: 1rem;
+}
+
+.notification-system--bottom-left {
+  bottom: 1rem;
+  left: 1rem;
+}
+
+.notification-system--top-center {
+  top: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.notification {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border-left: 4px solid;
+  pointer-events: auto;
+  transform: translateX(100%);
+  opacity: 0;
+  transition: all 0.3s ease;
+  max-width: 100%;
+  word-wrap: break-word;
+}
+
+.notification--visible {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+.notification--exiting {
+  transform: translateX(100%);
+  opacity: 0;
+}
+
+/* Notification types */
+.notification--success {
+  border-left-color: #28a745;
+}
+
+.notification--success .notification__icon {
+  color: #28a745;
+}
+
+.notification--error {
+  border-left-color: #dc3545;
+}
+
+.notification--error .notification__icon {
+  color: #dc3545;
+}
+
+.notification--warning {
+  border-left-color: #ffc107;
+}
+
+.notification--warning .notification__icon {
+  color: #ffc107;
+}
+
+.notification--info {
+  border-left-color: #17a2b8;
+}
+
+.notification--info .notification__icon {
+  color: #17a2b8;
+}
+
+.notification__icon {
+  flex-shrink: 0;
+  margin-top: 0.125rem;
+}
+
+.notification__content {
+  flex: 1;
+  min-width: 0;
+}
+
+.notification__title {
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: #212529;
+  margin-bottom: 0.25rem;
+  line-height: 1.4;
+}
+
+.notification__message {
+  font-size: 0.8125rem;
+  color: #6c757d;
+  line-height: 1.4;
+  margin-bottom: 0.5rem;
+}
+
+.notification__action {
+  background: none;
+  border: none;
+  color: #007bff;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 0;
+  text-decoration: underline;
+  margin-top: 0.25rem;
+}
+
+.notification__action:hover {
+  color: #0056b3;
+}
+
+.notification__close {
+  flex-shrink: 0;
+  background: none;
+  border: none;
+  color: #6c757d;
+  cursor: pointer;
+  padding: 0.25rem;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+  margin-top: -0.25rem;
+  margin-right: -0.25rem;
+}
+
+.notification__close:hover {
+  color: #495057;
+  background-color: #f8f9fa;
+}
+
+/* Left-side positioning adjustments */
+.notification-system--top-left .notification,
+.notification-system--bottom-left .notification {
+  transform: translateX(-100%);
+}
+
+.notification-system--top-left .notification--visible,
+.notification-system--bottom-left .notification--visible {
+  transform: translateX(0);
+}
+
+.notification-system--top-left .notification--exiting,
+.notification-system--bottom-left .notification--exiting {
+  transform: translateX(-100%);
+}
+
+/* Center positioning adjustments */
+.notification-system--top-center .notification {
+  transform: translateY(-100%);
+}
+
+.notification-system--top-center .notification--visible {
+  transform: translateY(0);
+}
+
+.notification-system--top-center .notification--exiting {
+  transform: translateY(-100%);
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .notification-system {
+    left: 1rem !important;
+    right: 1rem !important;
+    max-width: none;
+    transform: none !important;
+  }
+
+  .notification {
+    margin-bottom: 0.5rem;
+    padding: 0.875rem;
+  }
+
+  .notification__title {
+    font-size: 0.8125rem;
+  }
+
+  .notification__message {
+    font-size: 0.75rem;
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .notification {
+    transition: opacity 0.2s ease;
+    transform: none !important;
+  }
+
+  .notification--visible {
+    opacity: 1;
+  }
+
+  .notification--exiting {
+    opacity: 0;
+  }
+}
+
+/* High contrast mode */
+@media (prefers-contrast: high) {
+  .notification {
+    border: 2px solid;
+    border-left-width: 6px;
+  }
+
+  .notification--success {
+    border-color: #28a745;
+  }
+
+  .notification--error {
+    border-color: #dc3545;
+  }
+
+  .notification--warning {
+    border-color: #ffc107;
+  }
+
+  .notification--info {
+    border-color: #17a2b8;
+  }
+}
