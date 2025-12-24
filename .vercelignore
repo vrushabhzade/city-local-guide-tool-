@@ -1,0 +1,55 @@
+# Dependencies
+node_modules
+*/node_modules
+
+# Development files
+.env
+.env.local
+.env.development
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+coverage
+*.test.ts
+*.test.tsx
+*.test.js
+*.test.jsx
+__tests__
+**/__tests__/**
+
+# Build artifacts (keep only what's needed)
+backend/dist
+shared/dist
+
+# IDE and editor files
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Documentation (optional, remove if you want docs deployed)
+docs
+*.md
+!README.md
+
+# Scripts
+scripts
+
+# Data files (if not needed for production)
+data
+
+# Kiro specific
+.kiro

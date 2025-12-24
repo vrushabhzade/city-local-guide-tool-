@@ -125,14 +125,14 @@ const FoodCard: React.FC<FoodCardProps> = ({ food, onViewDetails, className = ''
         </div>
 
         <div className="food-description">
-          <p className="cultural-context">{food.culturalSignificance?.culturalContext || food.culturalStory}</p>
+          <p className="cultural-context">{food.culturalSignificance?.culturalContext || (food as any).culturalStory}</p>
         </div>
 
         <div className="food-details">
           <div className="price-info">
             <span className="price-label">Price:</span>
-            <span className="price-value">{formatPrice(food.costRange || food.priceRange)}</span>
-            <span className="portion-size">per {(food.costRange || food.priceRange)?.portionSize || 'serving'}</span>
+            <span className="price-value">{formatPrice(food.costRange || (food as any).priceRange)}</span>
+            <span className="portion-size">per {(food.costRange || (food as any).priceRange)?.portionSize || 'serving'}</span>
           </div>
           
           <div className="serving-style">
@@ -162,8 +162,8 @@ const FoodCard: React.FC<FoodCardProps> = ({ food, onViewDetails, className = ''
             <span className="season-icon">📅</span>
             <span className="season-text">
               {food.seasonality?.availability === 'seasonal' 
-                ? `Best in: ${food.seasonality?.bestMonths?.join(', ') || food.bestSeason?.join(', ') || 'Not specified'}`
-                : `Festival special: ${food.seasonality?.festivalAssociation?.join(', ') || food.festivalConnections?.join(', ') || 'Not specified'}`
+                ? `Best in: ${food.seasonality?.bestMonths?.join(', ') || (food as any).bestSeason?.join(', ') || 'Not specified'}`
+                : `Festival special: ${food.seasonality?.festivalAssociation?.join(', ') || (food as any).festivalConnections?.join(', ') || 'Not specified'}`
               }
             </span>
           </div>
@@ -173,7 +173,7 @@ const FoodCard: React.FC<FoodCardProps> = ({ food, onViewDetails, className = ''
         <div className="vendor-info">
           <span className="vendor-icon">📍</span>
           <span className="vendor-count">
-            {(food.vendorLocations || food.vendors || []).length} vendor{(food.vendorLocations || food.vendors || []).length !== 1 ? 's' : ''} available
+            {(food.vendorLocations || (food as any).vendors || []).length} vendor{(food.vendorLocations || (food as any).vendors || []).length !== 1 ? 's' : ''} available
           </span>
         </div>
 

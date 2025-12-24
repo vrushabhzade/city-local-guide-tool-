@@ -1,6 +1,6 @@
-# Maharashtra Culture Guide
+# Maharashtra City Local Guide
 
-A comprehensive web application serving as an intelligent cultural and travel guide for Maharashtra state, India. The system bridges communication gaps between visitors and local communities by providing accurate, culturally sensitive, and hyper-local information.
+A comprehensive web application serving as an intelligent local guide for Maharashtra cities, providing cultural insights, food recommendations, and travel assistance. The system bridges communication gaps between visitors and local communities by providing accurate, culturally sensitive, and hyper-local information.
 
 ## 🚀 Quick Start
 
@@ -27,6 +27,26 @@ cd frontend && npm run dev
 - **Main Application**: http://localhost:3002
 - **API Endpoints**: http://localhost:3000/api
 - **Health Check**: http://localhost:3000/health
+
+## 🌐 Deploy to Vercel
+
+### Quick Deploy
+```bash
+npm install -g vercel
+npm run deploy
+```
+
+### Environment Variables Required
+Set these in your Vercel dashboard:
+```env
+VITE_API_BASE_URL=https://your-app.vercel.app/api
+VITE_GOOGLE_MAPS_API_KEY=your_google_maps_key
+MONGODB_URI=mongodb+srv://user:pass@cluster.mongodb.net/dbname
+JWT_SECRET=your_super_secret_key
+CORS_ORIGIN=https://your-app.vercel.app
+```
+
+📚 **Full deployment guide**: [DEPLOYMENT.md](./DEPLOYMENT.md) | [QUICK_DEPLOY.md](./QUICK_DEPLOY.md)
 
 ## 🎯 Current Status: Demo Mode
 

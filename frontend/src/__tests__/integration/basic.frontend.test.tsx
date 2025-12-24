@@ -246,9 +246,9 @@ describe('Basic Frontend Integration Tests', () => {
       const consoleSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
 
       // Create a component that throws an error
-      const ThrowError = () => {
-        throw new Error('Test error');
-      };
+      // const ThrowError = () => {
+      //   throw new Error('Test error');
+      // };
 
       // This should not crash the test
       const { container } = render(

@@ -5,19 +5,18 @@
  */
 
 import React from 'react';
-import { render, screen, fireEvent, waitFor } from '@testing-library/react';
+import { render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { BrowserRouter } from 'react-router-dom';
 import { Provider } from 'react-redux';
 import { configureStore } from '@reduxjs/toolkit';
 import App from '../../App';
-import { Layout } from '../../components/common/Layout';
-import { Header } from '../../components/common/Header';
-import { SearchBar } from '../../components/common/SearchBar';
-import { CityCard } from '../../components/city/CityCard';
-import { CulturalContent } from '../../components/cultural/CulturalContent';
-import { TranslationInput } from '../../components/translator/TranslationInput';
-import { FoodCard } from '../../components/food/FoodCard';
+import Layout from '../../components/common/Layout';
+import Header from '../../components/common/Header';
+import SearchBar from '../../components/common/SearchBar';
+import CityCard from '../../components/city/CityCard';
+import CulturalContent from '../../components/cultural/CulturalContent';
+import TranslationInput from '../../components/translator/TranslationInput';
 import { apiService } from '../../services/apiService';
 
 // Mock API service
